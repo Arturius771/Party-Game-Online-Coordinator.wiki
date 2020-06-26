@@ -20,3 +20,13 @@ Then click start! The following images show how each stage will look to your par
 ### "Everyone unmute and start the game!"
 ![Everyone unmute and start the game!](https://github.com/Arturius771/Party-Game-Online-Coordinator/blob/master/Images/2020-06-26_11-14-52.png)
 
+# How to download
+
+Navigate to the Code tab above
+![Navigate to the Code tab above](https://github.com/Arturius771/Party-Game-Online-Coordinator/blob/master/Images/2020-06-26_13-58-35.png)
+
+Click on the green clone button and select download zip
+![Click on the green clone button and select download zip](https://github.com/Arturius771/Party-Game-Online-Coordinator/blob/master/Images/2020-06-26_13-57-30.png)
+
+Inside that zip file is "PartyGameOnlineCoordinator.exe" and the solution files. 
+
